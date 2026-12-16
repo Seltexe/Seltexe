@@ -38,6 +38,7 @@ Hello! 👋 My name is Adrien Fornerod, and I am passionate about technology and
 ---
 
 ## 📂 Notable Projects
+- https://seltexe.itch.io/gamble-for-olivier (Internal Game Jam at Game Academy Avignon, made in 48 hours)
 
 ## Personal projects
 - https://github.com/Seltexe/VulkanBase (C++, Vulkan)
